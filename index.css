@@ -1,0 +1,215 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #d7f0ec;
+    background: linear-gradient(135deg, #d7f0ec 0%, #c6eff5 20%);
+}
+
+/* ================= GLOBAL ================= */
+span {
+    color: #359eac;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 20px;
+}
+
+/* ================= HEADER ================= */
+header {
+    background: rgb(13, 6, 39);
+    color: white;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ================= SECTIONS ================= */
+section {
+    padding: 80px 0;
+}
+
+/* ================= ACCUEIL ================= */
+#accueil .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+#accueil p {
+    font-size: 1.3rem;
+}
+
+#accueil img {
+    max-width: 500px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* ================= A PROPOS ================= */
+.profil-container {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.profil-container img {
+    max-width: 400px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* ================= PROJETS ================= */
+.projets-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.projet-card {
+    background: #eee;
+    padding: 20px;
+    flex: 1;
+    min-width: 250px;
+    border-radius: 10px;
+}
+
+/* ================= COMPETENCES ================= */
+.competences-grid {
+    justify-content: space-between;
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.skill {
+    margin-bottom: 15px;
+}
+
+.bar {
+    background: #ddd;
+    height: 10px;
+    border-radius: 5px;
+}
+
+.bar div {
+    background: #359eac;
+    height: 100%;
+    border-radius: 5px;
+}
+
+/* ================= CONTACT ================= */
+#contact {
+    background: rgb(13, 6, 39);
+    color: white;
+}
+
+.contact-text {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+form {
+    max-width: 600px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+.btn {
+    display: inline-block;
+    background: #359eac;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+/* ================= IMAGES ================= */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+
+    /* Header */
+    .header-container {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* Accueil */
+    #accueil .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* A propos */
+    .profil-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* Compétences */
+    .competences-grid {
+        flex-direction: column;
+    }
+
+    /* Projets */
+    .projets-container {
+        flex-direction: column;
+    }
+}
